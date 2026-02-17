@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header, footer {
+    background-color: lightcoral;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+    background-color: lightblue;
+    min-height: 80vh;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+button {
+    background-color: lightseagreen;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 10px; /* Reduced from 50px to make it look better */
+    color: white;
+    font-weight: bold;
+}
+
+button:hover { 
+    background-color: greenyellow; 
+    color: black;
+}
+
+textarea, input {
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%; /* Ensures it fits inside the container */
+    font-family: sans-serif;
+}

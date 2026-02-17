@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Manipulation with RegEx</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Text Manipulation with RegEx</h1>
+    </header>
+
+    <main>
+        <div class="container">
+            <textarea id="inputText" placeholder="Enter your text here..." rows="10"></textarea>
+            <br />
+            
+            <label for="searchText">Search for:</label>
+            <input type="text" id="searchText" placeholder="Enter search term (or RegEx)">
+            
+            <label for="replaceText">Replace with:</label>
+            <input type="text" id="replaceText" placeholder="Enter replacement text">
+            <br />
+            
+            <button onclick="performSearch()">Search</button>
+            <button onclick="performReplace()">Replace</button>
+            <button onclick="performFormat()">Format (Title Case)</button>
+            
+            <div id="results">
+                <h3>Results</h3>
+                <textarea id="outputText" placeholder="Result will be displayed here..." rows="10" readonly></textarea>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Text Manipulation with RegEx. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
